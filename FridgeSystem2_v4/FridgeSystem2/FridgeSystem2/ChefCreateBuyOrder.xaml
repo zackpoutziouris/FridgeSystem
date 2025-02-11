@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefCreateBuyOrder"
+             Title="Chef Create Buy Order">
+    <VerticalStackLayout Padding="20">
+        <!-- Label for title -->
+        <Label Text="Enter Supplier Name" 
+               FontSize="20"
+               VerticalOptions="Center" 
+               HorizontalOptions="Center" />
+
+        <!-- Entry for Supplier Name -->
+        <Entry x:Name="supplierNameEntry"
+               Placeholder="Enter Supplier Name"
+               VerticalOptions="Center" />
+
+        <!-- Button to Create Buy Order -->
+        <Button Text="Create Buy Order" 
+                Clicked="OnCreateBuyOrderClicked" />
+
+        <!-- Button to Go Back to ChefHomePage -->
+        <Button Text="Back" 
+                Clicked="OnBackButtonClicked" />
+
+        <!-- Label to display messages -->
+        <Label x:Name="messageLabel" 
+               TextColor="Red"
+               VerticalOptions="Center" 
+               HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>

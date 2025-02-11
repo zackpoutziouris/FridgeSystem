@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.AdminLoginPage">
+
+    <VerticalStackLayout
+        Padding="30,0"
+        Spacing="25">
+
+        <!-- Title -->
+        <Label
+            Text="Admin Login"
+            FontSize="32"
+            HorizontalOptions="Center"
+            SemanticProperties.HeadingLevel="Level1"/>
+
+        <!-- Admin ID -->
+        <Label Text="Admin ID:"/>
+        <Entry x:Name="AdminIdEntry" Placeholder="Enter Admin ID"/>
+
+        <!-- Password -->
+        <Label Text="Password:"/>
+        <Entry x:Name="PasswordEntry " Placeholder="Enter Password" IsPassword="True"/>
+
+        <!-- Buttons -->
+        <Button
+            Text="Login"
+            Clicked="OnLoginClicked"
+            HorizontalOptions="Fill" />
+
+        <Button
+            Text="Close App"
+            Clicked="OnCloseAppClicked"
+            HorizontalOptions="Fill" />
+    </VerticalStackLayout>
+
+</ContentPage>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefSetupHealthDoc"
+             Title="Chef Setup Health Document">
+
+    <VerticalStackLayout Spacing="15" Padding="20">
+        <Label Text="Welcome! Set up your Health Document"
+               HorizontalOptions="Center" />
+
+        <!-- Date Entry Fields -->
+        <Entry x:Name="startDateEntry" 
+               Placeholder="Enter Start Date (yyyy-MM-dd)" 
+               Keyboard="Text" IsVisible="False" />
+
+        <Entry x:Name="endDateEntry" 
+               Placeholder="Enter End Date (yyyy-MM-dd)" 
+               Keyboard="Text" IsVisible="False" />
+
+        <!-- Button to submit the health document setup -->
+        <Button x:Name="setupHealthDocButton" 
+                Text="Setup Health Document" 
+                IsVisible="False" 
+                Clicked="OnSetupHealthDocButtonClicked" />
+
+        <!-- Back Button -->
+        <Button Text="Back" Clicked="OnBackButtonClicked" />
+    </VerticalStackLayout>
+</ContentPage>

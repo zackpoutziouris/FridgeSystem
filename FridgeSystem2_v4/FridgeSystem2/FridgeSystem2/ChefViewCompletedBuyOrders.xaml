@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefViewCompletedBuyOrders"
+             Title="Chef View Completed Buy Orders">
+    <ScrollView>
+        <VerticalStackLayout>
+            <ListView x:Name="OrdersListView" 
+                      HasUnevenRows="True" 
+                      VerticalOptions="FillAndExpand">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <StackLayout Padding="10">
+                                <!-- Displaying CompletedBuyOrder row details -->
+                                <Label Text="{Binding BuyOrder.CompletedBuyOrderID, StringFormat='Buy Order ID: {0}'}" FontSize="Medium" FontAttributes="Bold"/>
+                                <Label Text="{Binding BuyOrder.OrderDate, StringFormat='Order Date: {0}'}" FontSize="Small"/>
+                                <Label Text="{Binding BuyOrder.SupplierName, StringFormat='Supplier: {0}'}" FontSize="Small"/>
+                                <Label Text="{Binding BuyOrder.RestaurantAddress, StringFormat='Restaurant Address: {0}'}" FontSize="Small"/>
+
+                                <!-- Displaying corresponding CompletedOrderItems rows -->
+                                <CollectionView ItemsSource="{Binding CompletedOrderItems}">
+                                    <CollectionView.ItemTemplate>
+                                        <DataTemplate>
+                                            <StackLayout Padding="10">
+                                                <Label Text="{Binding ItemName, StringFormat='Item Name: {0}'}" FontSize="Small"/>
+                                                <Label Text="{Binding ItemQuantity, StringFormat='Quantity Ordered: {0}'}" FontSize="Small"/>
+                                                <Label Text="{Binding QuantityDelivered, StringFormat='Quantity Delivered: {0}'}" FontSize="Small"/>
+                                            </StackLayout>
+                                        </DataTemplate>
+                                    </CollectionView.ItemTemplate>
+                                </CollectionView>
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <Button 
+                Text="Back"
+                Clicked="OnBackClicked" 
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

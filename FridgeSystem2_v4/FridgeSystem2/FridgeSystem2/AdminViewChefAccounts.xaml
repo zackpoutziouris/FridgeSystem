@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.AdminViewChefAccounts"
+             Title="View Chef Accounts">
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <!-- ListView to display Chef accounts -->
+        <ListView x:Name="ChefAccountsListView"
+                  HasUnevenRows="True">
+            <ListView.Header>
+                <StackLayout Padding="10">
+                    <Label Text="Chef Accounts" FontSize="20" FontAttributes="Bold"/>
+                </StackLayout>
+            </ListView.Header>
+
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame BorderColor="Gray" Padding="10" Margin="5">
+                            <StackLayout>
+                                <Label Text="{Binding DisplayText}" FontSize="16"/>
+                            </StackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <!-- Back to Admin Home Button -->
+        <Button 
+            Text="Back to Admin Home"
+            Clicked="OnBackToAdminHomeClicked" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>

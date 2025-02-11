@@ -1,0 +1,317 @@
+is_global = true
+build_property.TargetFramework = net8.0-windows10.0.19041.0
+build_property.TargetPlatformMinVersion = 10.0.17763.0
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 9A19103F-16F7-4668-BE54-9A1E7A4F7556
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FridgeSystem2
+build_property.ProjectDir = C:\Users\offic\Downloads\FridgeSystem2\FridgeSystem2\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTAotOptimizerEnabled = true
+build_property.CsWinRTAotExportsEnabled = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptIn = 
+build_property.CsWinRTRcwFactoryFallbackGeneratorForceOptOut = 
+build_property.CsWinRTCcwLookupTableGeneratorEnabled = true
+build_property.CsWinRTMergeReferencedActivationFactories = 
+build_property.CsWinRTAotWarningLevel = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminChangeChefPass.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminChangeChefPass.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminChangeChefPass.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminChangeChefPass.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminChangeDriverPass.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminChangeDriverPass.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminChangeDriverPass.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminChangeDriverPass.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminCreateAdminAccount.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminCreateAdminAccount.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminCreateAdminAccount.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminCreateAdminAccount.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminCreateChefAccount.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminCreateChefAccount.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminCreateChefAccount.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminCreateChefAccount.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminDeleteAdminAccount.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminDeleteAdminAccount.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminDeleteAdminAccount.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminDeleteAdminAccount.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminDeleteChefAccount.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminDeleteChefAccount.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminDeleteChefAccount.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminDeleteChefAccount.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminDeleteDriverAccount.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminDeleteDriverAccount.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminDeleteDriverAccount.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminDeleteDriverAccount.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminHomePage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminLoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminLoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminLoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminLoginPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminViewAdminAccounts.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminViewAdminAccounts.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminViewAdminAccounts.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminViewAdminAccounts.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminViewChefAccounts.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminViewChefAccounts.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminViewChefAccounts.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminViewChefAccounts.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AdminViewDriverAccounts.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AdminViewDriverAccounts.xaml
+build_metadata.AdditionalFiles.TargetPath = AdminViewDriverAccounts.xaml
+build_metadata.AdditionalFiles.RelativePath = AdminViewDriverAccounts.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefAcceptOTP.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefAcceptOTP.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefAcceptOTP.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefAcceptOTP.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefChangePassword.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefChangePassword.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefChangePassword.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefChangePassword.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefChangeRestaurantAddress.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefChangeRestaurantAddress.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefChangeRestaurantAddress.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefChangeRestaurantAddress.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefCreateBuyOrder.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefCreateBuyOrder.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefCreateBuyOrder.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefCreateBuyOrder.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefCreateBuyOrderInsertItems.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefCreateBuyOrderInsertItems.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefCreateBuyOrderInsertItems.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefCreateBuyOrderInsertItems.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefDeleteActiveBuyOrder.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefDeleteActiveBuyOrder.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefDeleteActiveBuyOrder.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefDeleteActiveBuyOrder.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefDeleteOTP.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefDeleteOTP.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefDeleteOTP.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefDeleteOTP.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefExportActiveBuyOrder.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefExportActiveBuyOrder.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefExportActiveBuyOrder.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefExportActiveBuyOrder.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefHomePage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefLoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefLoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefLoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefLoginPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefManageFridgeItems.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefManageFridgeItems.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefManageFridgeItems.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefManageFridgeItems.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefSetupHealthDoc.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefSetupHealthDoc.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefSetupHealthDoc.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefSetupHealthDoc.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefVerifyUser.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefVerifyUser.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefVerifyUser.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefVerifyUser.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefViewActiveBuyOrders.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefViewActiveBuyOrders.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefViewActiveBuyOrders.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefViewActiveBuyOrders.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefViewCompletedBuyOrders.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefViewCompletedBuyOrders.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefViewCompletedBuyOrders.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefViewCompletedBuyOrders.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/ChefViewNotifications.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.ChefViewNotifications.xaml
+build_metadata.AdditionalFiles.TargetPath = ChefViewNotifications.xaml
+build_metadata.AdditionalFiles.RelativePath = ChefViewNotifications.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/DriverCreateAccount.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.DriverCreateAccount.xaml
+build_metadata.AdditionalFiles.TargetPath = DriverCreateAccount.xaml
+build_metadata.AdditionalFiles.RelativePath = DriverCreateAccount.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/DriverHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.DriverHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = DriverHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = DriverHomePage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/DriverLoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.DriverLoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = DriverLoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = DriverLoginPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/InternalConfigPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.InternalConfigPage.xaml
+build_metadata.AdditionalFiles.TargetPath = InternalConfigPage.xaml
+build_metadata.AdditionalFiles.RelativePath = InternalConfigPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/InternalHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.InternalHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = InternalHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = InternalHomePage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/InternalInsertRemove.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.InternalInsertRemove.xaml
+build_metadata.AdditionalFiles.TargetPath = InternalInsertRemove.xaml
+build_metadata.AdditionalFiles.RelativePath = InternalInsertRemove.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/InternalLoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.InternalLoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = InternalLoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = InternalLoginPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/InternalReConfigPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.InternalReConfigPage.xaml
+build_metadata.AdditionalFiles.TargetPath = InternalReConfigPage.xaml
+build_metadata.AdditionalFiles.RelativePath = InternalReConfigPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearConfigPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearConfigPage.xaml
+build_metadata.AdditionalFiles.TargetPath = RearConfigPage.xaml
+build_metadata.AdditionalFiles.RelativePath = RearConfigPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearDoorOpened.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearDoorOpened.xaml
+build_metadata.AdditionalFiles.TargetPath = RearDoorOpened.xaml
+build_metadata.AdditionalFiles.RelativePath = RearDoorOpened.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = RearHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = RearHomePage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearInsertActiveBuyOrderID.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearInsertActiveBuyOrderID.xaml
+build_metadata.AdditionalFiles.TargetPath = RearInsertActiveBuyOrderID.xaml
+build_metadata.AdditionalFiles.RelativePath = RearInsertActiveBuyOrderID.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearInsertItems.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearInsertItems.xaml
+build_metadata.AdditionalFiles.TargetPath = RearInsertItems.xaml
+build_metadata.AdditionalFiles.RelativePath = RearInsertItems.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearLoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearLoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = RearLoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = RearLoginPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearOpenDoor.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearOpenDoor.xaml
+build_metadata.AdditionalFiles.TargetPath = RearOpenDoor.xaml
+build_metadata.AdditionalFiles.RelativePath = RearOpenDoor.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/RearReConfigPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.RearReConfigPage.xaml
+build_metadata.AdditionalFiles.TargetPath = RearReConfigPage.xaml
+build_metadata.AdditionalFiles.RelativePath = RearReConfigPage.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/offic/Downloads/FridgeSystem2/FridgeSystem2/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FridgeSystem2.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml

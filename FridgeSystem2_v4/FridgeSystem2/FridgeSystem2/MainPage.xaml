@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            
+            <!-- Title -->
+            <Label
+                Text="Fridge System"
+                FontSize="32"
+                HorizontalOptions="Center"
+                SemanticProperties.HeadingLevel="Level1"/>
+            
+            <!-- Buttons -->
+            <Button
+                Text="Admin App"
+                Clicked="OnAdminAppClicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                Text="Chef App"
+                Clicked="OnChefAppClicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+            Text="Driver App"
+            Clicked="OnDriverAppClicked"
+            HorizontalOptions="Fill" />
+
+            <Button 
+                Text="Rear Door App" 
+                Clicked="OnRearDoorAppClicked"
+                BackgroundColor="LightGray"
+                TextColor="Black"
+                Padding="10"
+            />
+
+            <Button 
+                Text="Internal Door App" 
+                Clicked="OnInternalDoorAppClicked"
+                BackgroundColor="LightGray"
+                TextColor="Black"
+                Padding="10"
+            />
+
+            <Button
+                Text="Close System"
+                Clicked="OnCloseSystemClicked"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

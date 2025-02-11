@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.InternalHomePage"
+             Title="InternalHomePage">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to Internal Home Page!"
+            FontSize="24"
+            HorizontalOptions="Center" />
+
+        <Button 
+            Text="Insert/Remove Items from Fridge"
+            Clicked="OnInsertRemoveItemsClicked"
+            HorizontalOptions="Center" />
+
+        <Button 
+            Text="Re-configure Internal Door"
+            Clicked="OnReconfigureInternalDoorClicked"
+            HorizontalOptions="Center" />
+
+        <Button 
+            Text="Close app"
+            Clicked="OnCloseAppClicked"
+            HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>
