@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefCreateBuyOrderInsertItems"
+             Title="Add Items To The Buy Order"
+             BackgroundColor="Black">
+
+    <!-- Added ScrollView -->
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <!-- Title Label -->
+            <Label Text="Enter Item Details"
+                   VerticalOptions="Center" 
+                   HorizontalOptions="Center" 
+                   TextColor="White" 
+                   FontSize="20"/>
+
+            <!-- Item Name TextBox -->
+            <Entry x:Name="itemNameEntry" 
+                   Placeholder="Enter item name" 
+                   VerticalOptions="CenterAndExpand"
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"/>
+
+            <!-- Item Quantity TextBox -->
+            <Entry x:Name="itemQuantityEntry" 
+                   Placeholder="Enter item quantity" 
+                   Keyboard="Numeric"
+                   VerticalOptions="CenterAndExpand"
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"/>
+
+            <!-- Add to Buy Order Button -->
+            <Button Text="Add to Buy Order"
+                    Clicked="OnAddToBuyOrderClicked"
+                    VerticalOptions="CenterAndExpand"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"/>
+
+            <!-- Finish Adding to Buy Order Button -->
+            <Button Text="Finish Adding to Buy Order"
+                    Clicked="OnFinishAddingToBuyOrderClicked"
+                    VerticalOptions="CenterAndExpand"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"/>
+
+            <!-- Cancel Buy Order Button -->
+            <Button Text="Cancel Buy Order"
+                    Clicked="OnCancelBuyOrderClicked"
+                    VerticalOptions="CenterAndExpand"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

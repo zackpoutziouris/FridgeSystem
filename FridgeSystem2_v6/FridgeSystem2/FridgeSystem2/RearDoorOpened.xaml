@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.RearDoorOpened"
+             Title="Rear Door Opened"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Insert Items Button -->
+            <Button Text="Insert Items"
+                    Clicked="OnInsertItemsClicked"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"
+                    HorizontalOptions="Center"/>
+
+            <!-- Close Rear Door Button -->
+            <Button Text="Close Rear Door"
+                    Clicked="OnBackClicked"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"
+                    HorizontalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

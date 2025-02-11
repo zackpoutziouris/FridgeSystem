@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.DriverSendOTP"
+             Title="Send OTP Request"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <!-- Fridge ID Label and Entry -->
+            <Label Text="Fridge ID:" TextColor="White" />
+            <Entry x:Name="fridgeIDEntry" 
+                   Placeholder="Enter Fridge ID" 
+                   BackgroundColor="White" 
+                   TextColor="Black" 
+                   PlaceholderColor="Black" />
+
+            <!-- Active Buy Order ID Label and Entry -->
+            <Label Text="Active Buy Order ID:" TextColor="White" />
+            <Entry x:Name="activeBuyOrderIDEntry" 
+                   Placeholder="Enter Active Buy Order ID" 
+                   Keyboard="Numeric" 
+                   BackgroundColor="White" 
+                   TextColor="Black" 
+                   PlaceholderColor="Black" />
+
+            <!-- Send OTP Request Button -->
+            <Button Text="Send OTP Request" 
+                    Clicked="OnSendOTPRequestClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black" />
+
+            <!-- Back Button -->
+            <Button Text="Back" 
+                    Clicked="OnBackClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

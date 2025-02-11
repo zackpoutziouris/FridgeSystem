@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefViewNotifications"
+             Title="View Notifications"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="15">
+            <!-- ListView to display notifications, with proper VerticalOptions -->
+            <ListView x:Name="NotificationsListView" 
+                      ItemSelected="OnNotificationSelected" 
+                      HasUnevenRows="True" 
+                      VerticalOptions="FillAndExpand"
+                      BackgroundColor="Gray">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <StackLayout Padding="10">
+                                <!-- Display Notification ID -->
+                                <Label Text="Notification ID:" FontAttributes="Bold" TextColor="Black"/>
+                                <Label Text="{Binding NotificationID}" TextColor="Black"/>
+
+                                <!-- Display Date the notification was received -->
+                                <Label Text="Date notification was received:" FontAttributes="Bold" TextColor="Black"/>
+                                <Label Text="{Binding DateOfNotification}" TextColor="Black"/>
+
+                                <!-- Display Notification Message -->
+                                <Label Text="Notification Message:" FontAttributes="Bold" TextColor="Black"/>
+                                <Label Text="{Binding NotificationMessage}" TextColor="Black"/>
+                            </StackLayout>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+            <!-- Buttons for clearing notifications and navigating back -->
+            <Button Text="Clear All Notifications" 
+                    Clicked="OnClearNotificationsClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black"/>
+            <Button Text="Back" 
+                    Clicked="OnBackClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

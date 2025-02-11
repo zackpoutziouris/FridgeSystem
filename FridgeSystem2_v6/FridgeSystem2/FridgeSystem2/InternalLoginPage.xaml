@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.InternalLoginPage"
+             Title="Internal Login"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="15">
+
+            <!-- Info Label -->
+            <Label Text="Log in to the currently configured chef to be able to re-configure the internal door."
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   TextColor="White"/>
+
+            <!-- Chef ID Entry -->
+            <Label Text="Chef ID:" TextColor="White"/>
+            <Entry x:Name="ChefIDEntry"
+                   Placeholder="Enter Chef ID"
+                   Keyboard="Default"
+                   HorizontalOptions="FillAndExpand"
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Black"/>
+
+            <!-- Password Entry -->
+            <Label Text="Password:" TextColor="White"/>
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Enter Password"
+                   IsPassword="True"
+                   Keyboard="Default"
+                   HorizontalOptions="FillAndExpand"
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Black"/>
+
+            <!-- Log In Button -->
+            <Button Text="Log In"
+                    Clicked="OnLoginClicked"
+                    HorizontalOptions="Center"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"/>
+
+            <!-- Back Button -->
+            <Button Text="Back"
+                    Clicked="OnBackClicked"
+                    HorizontalOptions="Center"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

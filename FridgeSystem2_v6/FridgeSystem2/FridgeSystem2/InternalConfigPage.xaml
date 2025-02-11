@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.InternalConfigPage"
+             Title="Configure Internal Door"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+        <!-- Title Label -->
+        <Label Text="Configure Internal Door" 
+               FontSize="24" 
+               HorizontalOptions="Center"
+               TextColor="White"/>
+
+        <!-- Chef ID Entry -->
+        <Label Text="Chef ID:" TextColor="White"/>
+        <Entry x:Name="ChefIDEntry" 
+               Placeholder="Enter Chef ID" 
+               BackgroundColor="White" 
+               TextColor="Black" 
+               PlaceholderColor="Black"/>
+
+        <!-- Chef Password Entry -->
+        <Label Text="Password:" TextColor="White"/>
+        <Entry x:Name="ChefPassEntry" 
+               Placeholder="Enter Chef Password" 
+               IsPassword="True"
+               BackgroundColor="White" 
+               TextColor="Black" 
+               PlaceholderColor="Black"/>
+
+        <!-- Configure Internal Door Button -->
+        <Button Text="Configure Internal Door" 
+                Clicked="OnConfigureInternalDoorClicked" 
+                BackgroundColor="Gray" 
+                TextColor="Black" 
+                FontSize="18"/>
+
+        <!-- Close App Button -->
+        <Button Text="Close App" 
+                Clicked="OnCloseAppClicked" 
+                BackgroundColor="Gray" 
+                TextColor="Black" 
+                FontSize="18"/>
+
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

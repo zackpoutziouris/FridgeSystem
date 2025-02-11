@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefExportActiveBuyOrder"
+             Title="Export An Active Buy Order"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+            <!-- Label for Active Buy Order ID -->
+            <Label Text="Enter Active Buy Order ID:" 
+                   FontSize="18" 
+                   TextColor="White"/>
+
+            <!-- Entry for Active Buy Order ID -->
+            <Entry x:Name="activeBuyOrderIDEntry" 
+                   Keyboard="Numeric" 
+                   Placeholder="Active Buy Order ID" 
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Gray"
+                   FontSize="16"/>
+
+            <!-- Export Button -->
+            <Button Text="Export Active Buy Order" 
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    Clicked="OnExportBuyOrderClicked" 
+                    FontSize="18"/>
+
+            <!-- Back Button -->
+            <Button Text="Back" 
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    Clicked="OnBackClicked" 
+                    FontSize="18"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

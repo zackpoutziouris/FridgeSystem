@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.AdminHomePage"
+             Title="Admin Home Page"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="15">
+            <!-- Title -->
+            <Label
+            Text="Admin Home Page"
+            FontSize="32"
+            TextColor="White"
+            HorizontalOptions="Center"
+            SemanticProperties.HeadingLevel="Level1"/>
+
+            <!-- Create Chef Account Button -->
+            <Button 
+            Text="Create Chef Account"
+            Clicked="OnCreateChefAccountClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- View Chef Accounts Button -->
+            <Button 
+            Text="View Chef Accounts"
+            Clicked="OnViewChefAccountsClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- Change Chef Password Button -->
+            <Button 
+            Text="Change a Chef Password"
+            Clicked="OnChangeChefPasswordClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- Delete Chef Account Button -->
+            <Button 
+            Text="Delete a Chef Account"
+            Clicked="OnDeleteChefAccountClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- View Driver Accounts Button -->
+            <Button 
+            Text="View Driver Accounts"
+            Clicked="OnViewDriverAccountsClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- Change Driver Password -->
+            <Button 
+            Text="Change Driver Password"
+            Clicked="OnChangeDriverPasswordClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- Delete Driver Account -->
+            <Button 
+            Text="Delete Driver Account"
+            Clicked="OnDeleteDriverAccountClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- Create Admin Account -->
+            <Button 
+            Text="Create Admin Account"
+            Clicked="OnCreateAdminAccountClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- View Admin Accounts -->
+            <Button 
+            Text="View Admin Accounts"
+            Clicked="OnViewAdminAccountsClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- Delete Admin Account -->
+            <Button 
+            Text="Delete an Admin Account"
+            Clicked="OnDeleteAdminAccountClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+            <!-- Log Out Button -->
+            <Button 
+            Text="Log Out"
+            Clicked="OnLogOutClicked"
+            BackgroundColor="Gray"
+            TextColor="Black"
+            HorizontalOptions="Fill"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

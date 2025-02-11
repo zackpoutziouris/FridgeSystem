@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.AdminCreateChefAccount"
+             Title="Create Chef Account"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="15">
+
+            <!-- Chef ID -->
+            <Label 
+                Text="Chef ID:" 
+                TextColor="White"/>
+            <Entry 
+                x:Name="ChefIDEntry" 
+                Placeholder="Enter Chef ID"
+                BackgroundColor="White"
+                TextColor="Black"
+                PlaceholderColor="Black"/>
+
+            <!-- Chef Password -->
+            <Label 
+                Text="Chef Password:" 
+                TextColor="White"/>
+            <Entry 
+                x:Name="ChefPassEntry" 
+                Placeholder="Enter Chef Password" 
+                IsPassword="True"
+                BackgroundColor="White"
+                TextColor="Black"
+                PlaceholderColor="Black"/>
+
+            <!-- Restaurant Address -->
+            <Label 
+                Text="Restaurant Address:" 
+                TextColor="White"/>
+            <Entry 
+                x:Name="RestaurantAddressEntry" 
+                Placeholder="Enter Restaurant Address"
+                BackgroundColor="White"
+                TextColor="Black"
+                PlaceholderColor="Black"/>
+
+            <!-- Create Account Button -->
+            <Button 
+                Text="Create Account"
+                Clicked="OnCreateAccountClicked" 
+                BackgroundColor="Gray"
+                TextColor="Black"
+                HorizontalOptions="Center"/>
+
+            <!-- Return to Admin Home Page Button -->
+            <Button 
+                Text="Return to Admin Home Page"
+                Clicked="OnReturnToAdminHomePageClicked" 
+                BackgroundColor="Gray"
+                TextColor="Black"
+                HorizontalOptions="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

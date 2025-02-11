@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.RearOpenDoor"
+             Title="Open Rear Door"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Title Text -->
+            <Label Text="Enter Rear One Time Password:"
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   TextColor="White"/>
+
+            <!-- OTP Label -->
+            <Label Text="One time password:" TextColor="White"/>
+
+            <!-- OTP Entry Field -->
+            <Entry x:Name="OtpEntry"
+                   Placeholder="Enter OTP"
+                   Keyboard="Numeric"
+                   HorizontalOptions="Center"
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="Black"/>
+
+            <!-- Submit OTP Button -->
+            <Button Text="Enter One Time Password"
+                    Clicked="OnEnterOtpClicked"
+                    HorizontalOptions="Center"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"/>
+
+            <!-- Back Button -->
+            <Button Text="Back"
+                    Clicked="OnBackClicked"
+                    HorizontalOptions="Center"
+                    BackgroundColor="Gray"
+                    TextColor="Black"
+                    FontSize="18"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

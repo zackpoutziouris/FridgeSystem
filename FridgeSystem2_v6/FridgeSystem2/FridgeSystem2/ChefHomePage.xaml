@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefHomePage"
+             Title="Chef Home Page"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <!-- Title -->
+            <Label
+                Text="Chef Home Page"
+                FontSize="32"
+                TextColor="White"
+                HorizontalOptions="Center"
+                SemanticProperties.HeadingLevel="Level1"/>
+
+            <!-- Create a buy order button -->
+            <Button
+                Text="Create a buy order"
+                Clicked="OnCreateBuyOrderClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- View active buy orders button -->
+            <Button
+                Text="View active buy orders"
+                Clicked="OnViewActiveBuyOrdersClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Delete an active buy order button -->
+            <Button
+                Text="Delete an active buy order"
+                Clicked="OnDeleteActiveBuyOrderClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- View completed buy orders button -->
+            <Button
+                Text="View completed buy orders"
+                Clicked="OnViewCompletedBuyOrdersClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Export an active buy order button -->
+            <Button
+                Text="Export an active buy order as a text file"
+                Clicked="OnExportActiveBuyOrderClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Change restaurant address button -->
+            <Button
+                Text="Change chef account restaurant address"
+                Clicked="OnChangeRestaurantAddressClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Change password button -->
+            <Button
+                Text="Change chef account password"
+                Clicked="OnChangePasswordClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- View notifications button -->
+            <Button
+                x:Name="ViewNotificationsButton"
+                Text="View notifications"
+                Clicked="OnViewNotificationsClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- View and approve incoming OTP requests button -->
+            <Button
+                Text="View and approve incoming OTP requests"
+                Clicked="OnAcceptOTPRequestsClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- View and delete accepted OTP requests button -->
+            <Button
+                Text="View and delete accepted OTP requests"
+                Clicked="OnDeleteOTPRequestsClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Manage fridge items button -->
+            <Button
+                Text="Manage fridge items"
+                Clicked="OnManageFridgeItemsClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Setup health document button -->
+            <Button
+                Text="Setup health document"
+                Clicked="OnSetupHealthDocClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Export health document button -->
+            <Button
+                Text="Export health document"
+                Clicked="OnExportHealthDocClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+
+            <!-- Log Out Button -->
+            <Button
+                Text="Log Out"
+                Clicked="OnLogOutClicked"
+                HorizontalOptions="Center"
+                BackgroundColor="Gray"
+                TextColor="Black" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

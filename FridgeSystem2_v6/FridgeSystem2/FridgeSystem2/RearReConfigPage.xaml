@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.RearReConfigPage"
+             Title="Re-configure Rear Door"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <!-- Title Text -->
+            <Label Text="Re-configure Rear Door" 
+                   FontSize="20" 
+                   HorizontalOptions="Center" 
+                   TextColor="White" />
+
+            <!-- New Chef ID Label and Entry -->
+            <Label Text="New Chef ID:" TextColor="White"/>
+            <Entry x:Name="NewChefIDEntry" 
+                   Placeholder="New Chef ID" 
+                   BackgroundColor="White" 
+                   TextColor="Black"
+                   PlaceholderColor="Black"/>
+
+            <!-- Password Label and Entry -->
+            <Label Text="Password:" TextColor="White"/>
+            <Entry x:Name="NewChefPassEntry" 
+                   Placeholder="Password" 
+                   IsPassword="True" 
+                   BackgroundColor="White" 
+                   TextColor="Black" 
+                   PlaceholderColor="Black"/>
+
+            <!-- Configure Button -->
+            <Button Text="Configure Rear Door" 
+                    Clicked="OnConfigureClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black" 
+                    FontSize="18"/>
+
+            <!-- Cancel Button -->
+            <Button Text="Cancel" 
+                    Clicked="OnCancelClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black" 
+                    FontSize="18"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

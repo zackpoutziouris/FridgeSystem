@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.InternalInsertRemove"
+             Title="Insert/Remove Items"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+        <!-- Manage Fridge Items Title -->
+        <Label Text="Manage Fridge Items" 
+               FontSize="24" 
+               FontAttributes="Bold" 
+               HorizontalOptions="Center" 
+               TextColor="White"/>
+
+        <!-- CollectionView for Fridge Items -->
+        <CollectionView ItemsSource="{Binding FridgeItems}" HeightRequest="250" BackgroundColor="Black">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                        <Frame BackgroundColor="Gray" BorderColor="Gray" Padding="10" Margin="5">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding ItemName}" 
+                                   FontSize="18" 
+                                   FontAttributes="Bold" 
+                                   TextColor="Black"/>
+                            <Label Text="{Binding ExpirationDate, StringFormat='Expires: {0:yyyy-MM-dd}'}" 
+                                   FontSize="14" 
+                                   TextColor="Black"/>
+                            <Label Text="{Binding ItemQuantity, StringFormat='Quantity: {0}'}" 
+                                   FontSize="14" 
+                                   TextColor="Black"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- Insert/Remove Item Title -->
+        <Label Text="Insert/Remove Item" 
+               FontSize="20" 
+               FontAttributes="Bold" 
+               HorizontalOptions="Center" 
+               TextColor="White"/>
+
+        <!-- Input Entries for Item Details -->
+        <Entry x:Name="ItemNameEntry" 
+               Placeholder="Item Name" 
+               BackgroundColor="White" 
+               TextColor="Black" 
+               PlaceholderColor="Black"/>
+        <Entry x:Name="ExpirationDateEntry" 
+               Placeholder="Expiration Date (YYYY-MM-DD)" 
+               BackgroundColor="White" 
+               TextColor="Black" 
+               PlaceholderColor="Black"/>
+        <Entry x:Name="QuantityEntry" 
+               Placeholder="Quantity" 
+               Keyboard="Numeric" 
+               BackgroundColor="White" 
+               TextColor="Black" 
+               PlaceholderColor="Black"/>
+
+        <!-- Insert/Remove Item Buttons -->
+        <HorizontalStackLayout Spacing="10">
+            <Button Text="Insert Item" 
+                    Clicked="OnInsertItemClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black" 
+                    FontSize="18"/>
+            <Button Text="Remove Item" 
+                    Clicked="OnRemoveItemClicked" 
+                    BackgroundColor="Gray" 
+                    TextColor="Black" 
+                    FontSize="18"/>
+        </HorizontalStackLayout>
+
+        <!-- Back Button -->
+        <Button Text="Back" 
+                Clicked="OnBackClicked" 
+                BackgroundColor="Gray" 
+                TextColor="Black" 
+                FontSize="18"/>
+
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

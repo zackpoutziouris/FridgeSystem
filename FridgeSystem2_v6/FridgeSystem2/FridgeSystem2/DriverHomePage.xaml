@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.DriverHomePage"
+             Title="Driver Home Page"
+             BackgroundColor="Black">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="15">
+
+            <!-- Title -->
+            <Label
+                Text="Driver Home Page"
+                FontSize="32"
+                TextColor="White"
+                HorizontalOptions="Center"
+                SemanticProperties.HeadingLevel="Level1"/>
+
+            <!-- Send OTP request Button -->
+            <Button 
+                Text="Send OTP request"
+                Clicked="OnSendOTPClicked" 
+                BackgroundColor="Gray"
+                TextColor="Black"
+                HorizontalOptions="Center" />
+
+            <!-- View accepted OTP requests Button -->
+            <Button 
+                Text="View accepted OTP requests"
+                Clicked="OnViewOTPClicked" 
+                BackgroundColor="Gray"
+                TextColor="Black"
+                HorizontalOptions="Center" />
+
+            <!-- Change password Button -->
+            <Button 
+                Text="Change password"
+                Clicked="OnChangePassClicked" 
+                BackgroundColor="Gray"
+                TextColor="Black"
+                HorizontalOptions="Center" />
+
+            <!-- Log out Button -->
+            <Button 
+                Text="Log out"
+                Clicked="OnLogOutClicked" 
+                BackgroundColor="Gray"
+                TextColor="Black"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

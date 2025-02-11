@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.DriverViewOTP"
+             Title="View OTP Requests"
+             BackgroundColor="Black">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <!-- Title Label -->
+        <Label Text="Your Approved OTP Requests:" 
+               FontAttributes="Bold"
+               TextColor="White" />
+
+        <!-- OTP Requests ListView with matching color scheme -->
+        <ListView x:Name="otpRequestsListView" 
+                  HasUnevenRows="True"
+                  BackgroundColor="Gray">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <StackLayout Padding="10">
+                            <!-- Displaying OTP Request details -->
+                            <Label Text="{Binding DisplayText}" 
+                                   FontSize="14" 
+                                   TextColor="Black"/>
+                        </StackLayout>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <!-- Request ID Label and Entry -->
+        <Label Text="Enter Request ID:" 
+               TextColor="White"/>
+        <Entry x:Name="requestIDEntry" 
+               Placeholder="Enter Request ID" 
+               Keyboard="Numeric" 
+               BackgroundColor="White" 
+               TextColor="Black" 
+               PlaceholderColor="Black"/>
+
+        <!-- View OTP Code Button -->
+        <Button Text="View OTP Code" 
+                Clicked="OnViewOTPClicked" 
+                BackgroundColor="Gray" 
+                FontSize="18" 
+                TextColor="Black" />
+
+        <!-- Back Button -->
+        <Button Text="Back" 
+                Clicked="OnBackClicked" 
+                BackgroundColor="Gray" 
+                FontSize="18" 
+                TextColor="Black" />
+
+    </VerticalStackLayout>
+</ContentPage>
