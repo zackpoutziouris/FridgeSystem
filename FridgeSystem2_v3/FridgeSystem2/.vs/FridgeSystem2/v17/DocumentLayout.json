@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|c:\\users\\offic\\downloads\\fridgesystem2\\fridgesystem2\\chefhomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|solutionrelative:fridgesystem2\\chefhomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|c:\\users\\offic\\downloads\\fridgesystem2\\fridgesystem2\\chefhomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|solutionrelative:fridgesystem2\\chefhomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|c:\\users\\offic\\downloads\\fridgesystem2\\fridgesystem2\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|solutionrelative:fridgesystem2\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|c:\\users\\offic\\downloads\\fridgesystem2\\fridgesystem2\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F75F0E5C-1071-44BC-9E38-E0F11D367D21}|FridgeSystem2\\FridgeSystem2.csproj|solutionrelative:fridgesystem2\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:389599138:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChefHomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\ChefHomePage.xaml.cs",
+              "RelativeDocumentMoniker": "FridgeSystem2\\ChefHomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\ChefHomePage.xaml.cs",
+              "RelativeToolTip": "FridgeSystem2\\ChefHomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-29T13:12:47.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChefHomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\ChefHomePage.xaml",
+              "RelativeDocumentMoniker": "FridgeSystem2\\ChefHomePage.xaml",
+              "ToolTip": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\ChefHomePage.xaml",
+              "RelativeToolTip": "FridgeSystem2\\ChefHomePage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-29T13:12:39.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "FridgeSystem2\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\MainPage.xaml.cs",
+              "RelativeToolTip": "FridgeSystem2\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-28T11:37:06.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\MainPage.xaml",
+              "RelativeDocumentMoniker": "FridgeSystem2\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\offic\\Downloads\\FridgeSystem2\\FridgeSystem2\\MainPage.xaml",
+              "RelativeToolTip": "FridgeSystem2\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-01-27T11:39:31.247Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
