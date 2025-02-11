@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.InternalInsertRemove"
+             Title="Insert/Remove Items">
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label 
+            Text="Manage Fridge Items"
+            FontSize="24"
+            FontAttributes="Bold"
+            HorizontalOptions="Center" />
+
+        <CollectionView ItemsSource="{Binding FridgeItems}" HeightRequest="250">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame BorderColor="Gray" Padding="10" Margin="5">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding ItemName}" FontSize="18" FontAttributes="Bold"/>
+                            <Label Text="{Binding ExpirationDate, StringFormat='Expires: {0:yyyy-MM-dd}'}" FontSize="14"/>
+                            <Label Text="{Binding ItemQuantity, StringFormat='Quantity: {0}'}" FontSize="14"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label 
+            Text="Insert/Remove Item" 
+            FontSize="20" 
+            FontAttributes="Bold" 
+            HorizontalOptions="Center" />
+
+        <Entry x:Name="ItemNameEntry" Placeholder="Item Name"/>
+        <Entry x:Name="ExpirationDateEntry" Placeholder="Expiration Date (YYYY-MM-DD)"/>
+        <Entry x:Name="QuantityEntry" Placeholder="Quantity" Keyboard="Numeric"/>
+
+        <HorizontalStackLayout Spacing="10">
+            <Button Text="Insert Item" Clicked="OnInsertItemClicked" BackgroundColor="LightGreen"/>
+            <Button Text="Remove Item" Clicked="OnRemoveItemClicked" BackgroundColor="LightCoral"/>
+        </HorizontalStackLayout>
+
+        <Button Text="Back" Clicked="OnBackClicked" BackgroundColor="LightGray"/>
+
+    </VerticalStackLayout>
+</ContentPage>

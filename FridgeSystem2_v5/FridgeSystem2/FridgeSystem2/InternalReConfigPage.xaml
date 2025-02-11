@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.InternalReConfigPage"
+             Title="InternalReConfigPage">
+    
+    <VerticalStackLayout Padding="20" Spacing="10">
+        <Label Text="Reconfigure Internal Door" FontSize="20" HorizontalOptions="Center" />
+
+        <Entry x:Name="NewChefIDEntry" Placeholder="New Chef ID" />
+        <Entry x:Name="NewChefPassEntry" Placeholder="Password" IsPassword="True" />
+
+        <Button Text="Configure Internal Door" Clicked="OnConfigureClicked" />
+        <Button Text="Cancel" Clicked="OnCancelClicked" />
+    </VerticalStackLayout>
+</ContentPage>

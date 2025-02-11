@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.DriverLoginPage"
+             Title="DriverLoginPage">
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <!-- Driver ID Entry -->
+        <Entry x:Name="driverIDEntry" 
+               Placeholder="Enter Driver ID" 
+               Keyboard="Text" />
+
+        <!-- Password Entry -->
+        <Entry x:Name="driverPassEntry" 
+               Placeholder="Enter Password" 
+               IsPassword="True" 
+               Keyboard="Text" />
+
+        <!-- Login Button -->
+        <Button Text="Log In" 
+                Clicked="OnLoginClicked" />
+
+        <!-- Create Account Button -->
+        <Button Text="Create Driver Account" 
+                Clicked="OnCreateAccountClicked" />
+
+        <!-- Close App Button -->
+        <Button Text="Close App" 
+                Clicked="OnCloseAppClicked" />
+    </VerticalStackLayout>
+</ContentPage>

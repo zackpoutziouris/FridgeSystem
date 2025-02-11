@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.DriverVerifyUser"
+             Title="DriverVerifyUser">
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label Text="Enter Chef ID:"
+           FontSize="18" />
+        <Entry x:Name="driverIDEntry"
+           Placeholder="Enter Driver ID"
+           FontSize="16"/>
+
+        <Label Text="Enter Password:"
+           FontSize="18" />
+        <Entry x:Name="driverPassEntry"
+           Placeholder="Enter Password"
+           IsPassword="True"
+           FontSize="16"/>
+
+        <Button Text="Verify Account"
+            Clicked="OnVerifyAccountClicked"
+            BackgroundColor="LightBlue"
+            FontSize="18"/>
+
+        <Button Text="Back"
+            Clicked="OnBackClicked"
+            BackgroundColor="LightGray"
+            FontSize="18"/>
+    </VerticalStackLayout>
+</ContentPage>

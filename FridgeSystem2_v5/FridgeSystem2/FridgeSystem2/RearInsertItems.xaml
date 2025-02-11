@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.RearInsertItems"
+             Title="RearInsertItems">
+    <VerticalStackLayout Padding="20">
+        <Label Text="Item Name" />
+        <Entry x:Name="ItemNameEntry" />
+
+        <Label Text="Expiration Date (YYYY-MM-DD)" />
+        <Entry x:Name="ExpirationDateEntry" />
+
+        <Label Text="Quantity" />
+        <Entry x:Name="QuantityEntry" Keyboard="Numeric" />
+
+        <Button Text="Add Item"
+            Clicked="OnAddItemClicked"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+
+        <Button Text="Finish Inserting Items"
+            Clicked="OnFinishInsertingItemsClicked"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+
+        <Button Text="Back"
+            Clicked="OnBackClicked"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>

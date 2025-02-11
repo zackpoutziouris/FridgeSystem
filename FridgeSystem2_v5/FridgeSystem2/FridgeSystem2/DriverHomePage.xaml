@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.DriverHomePage"
+             Title="DriverHomePage">
+    <VerticalStackLayout>
+        <Button 
+            Text="Send OTP request"
+            Clicked="OnSendOTPClicked" 
+            HorizontalOptions="Center" />
+
+        <Button 
+            Text="View accepted OTP requests"
+            Clicked="OnViewOTPClicked" 
+            HorizontalOptions="Center" />
+
+        <Button 
+            Text="Change password"
+            Clicked="OnChangePassClicked" 
+            HorizontalOptions="Center" />
+
+        <Button 
+            Text="Log out"
+            Clicked="OnLogOutClicked" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>

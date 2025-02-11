@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.ChefExportActiveBuyOrder"
+             Title="Export Active Buy Order">
+    <VerticalStackLayout Padding="20">
+        <Label Text="Enter Active Buy Order ID:" />
+        <Entry x:Name="activeBuyOrderIDEntry" Keyboard="Numeric" Placeholder="Active Buy Order ID" />
+
+        <Button Text="Export Active Buy Order" Clicked="OnExportBuyOrderClicked" />
+        <Button Text="Back" Clicked="OnBackClicked" />
+    </VerticalStackLayout>
+</ContentPage>

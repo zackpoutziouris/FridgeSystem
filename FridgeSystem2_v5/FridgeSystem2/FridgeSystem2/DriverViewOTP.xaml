@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.DriverViewOTP"
+             Title="View OTP Requests">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        <Label Text="Your Approved OTP Requests:" FontAttributes="Bold"/>
+
+        <ListView x:Name="otpRequestsListView" HasUnevenRows="True">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Padding="10" Margin="5">
+                            <StackLayout>
+                                <Label Text="{Binding DisplayText}" FontSize="14"/>
+                            </StackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Label Text="Enter Request ID:" />
+        <Entry x:Name="requestIDEntry" Placeholder="Enter Request ID" Keyboard="Numeric"/>
+
+        <Button Text="View OTP Code" Clicked="OnViewOTPClicked"/>
+        <Button Text="Back" Clicked="OnBackClicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>
