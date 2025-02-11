@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.AdminHomePage"
+             Title="Admin App">
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <!-- Create Chef Account Button -->
+        <Button 
+            Text="Create Chef Account"
+            Clicked="OnCreateChefAccountClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- View Chef Accounts Button -->
+        <Button 
+            Text="View Chef Accounts"
+            Clicked="OnViewChefAccountsClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Change Chef Password Button -->
+        <Button 
+            Text="Change a Chef Password"
+            Clicked="OnChangeChefPasswordClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Delete Chef Account Button -->
+        <Button 
+            Text="Delete a Chef Account"
+            Clicked="OnDeleteChefAccountClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- View Driver Accounts Button -->
+        <Button 
+            Text="View Driver Accounts"
+            Clicked="OnViewDriverAccountsClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Change Driver Password -->
+        <Button 
+            Text="Change Driver Password"
+            Clicked="OnChangeDriverPasswordClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Delete Driver Account -->
+        <Button 
+            Text="Delete Driver Account"
+            Clicked="OnDeleteDriverAccountClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Create Admin Account -->
+        <Button 
+            Text="Create Admin Account"
+            Clicked="OnCreateAdminAccountClicked" 
+            HorizontalOptions="Center" />
+        
+        <!-- View Admin Accounts -->
+        <Button 
+            Text="View Admin Accounts"
+            Clicked="OnViewAdminAccountsClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Delete Admin Account -->
+        <Button 
+            Text="Delete an Admin Account"
+            Clicked="OnDeleteAdminAccountClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Log Out Button -->
+        <Button 
+            Text="Log Out"
+            Clicked="OnLogOutClicked" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>

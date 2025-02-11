@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.AdminDeleteAdminAccount"
+             Title="Delete Admin Account">
+
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <Label Text="Enter Admin ID to Delete:" FontSize="18"/>
+        <Entry x:Name="AdminIDEntry" Placeholder="Admin ID" Keyboard="Numeric"/>
+
+        <Button Text="Delete Admin Account"
+                Clicked="OnDeleteAdminAccountClicked"
+                BackgroundColor="Red"
+                TextColor="White"/>
+
+        <Button Text="Back to Admin Home"
+                Clicked="OnBackToAdminHomeClicked"/>
+    </VerticalStackLayout>
+</ContentPage>
