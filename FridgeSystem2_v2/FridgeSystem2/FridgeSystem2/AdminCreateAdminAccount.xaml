@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FridgeSystem2.AdminCreateAdminAccount"
+             Title="Create Admin Account">
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <!-- Admin ID -->
+        <Label Text="Enter Admin ID" />
+        <Entry x:Name="AdminIDEntry" Placeholder="Admin ID" Keyboard="Numeric" />
+
+        <!-- Admin Password -->
+        <Label Text="Enter Admin Password" />
+        <Entry x:Name="AdminPassEntry" Placeholder="Admin Password" IsPassword="True" />
+
+        <!-- Create Account Button -->
+        <Button 
+            Text="Create Admin Account"
+            Clicked="OnCreateAdminAccountClicked" 
+            HorizontalOptions="Center" />
+
+        <!-- Back to Admin Home Button -->
+        <Button 
+            Text="Back to Admin Home"
+            Clicked="OnBackToAdminHomeClicked" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
