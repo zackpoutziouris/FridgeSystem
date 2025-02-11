@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ChefClient.HomePage"
+             Title="Home">
+
+    <Shell.TitleView>
+        <Grid>
+            <Label Text="Home"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center" 
+               VerticalTextAlignment="Center" />
+            <Label Text="Logout"
+                   TextDecorations="Underline"
+                   Padding="18"
+                   HorizontalTextAlignment="End"
+                   Grid.Column="1">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnLogoutTapped" />
+                </Label.GestureRecognizers>
+            </Label>
+        </Grid>
+    </Shell.TitleView>
+    
+    <VerticalStackLayout>
+
+        <Grid RowDefinitions="Auto, Auto"
+          ColumnDefinitions=".50*, .50*"
+          Padding="10"
+          RowSpacing="10"
+          ColumnSpacing="10">
+            
+            <!-- Page Content to go here -->
+            <Label Text="Navigation"
+                   Grid.ColumnSpan="2"
+                   HorizontalTextAlignment="Center" />
+
+            <Label Text="View and Manage Fridge Content"
+                   Grid.Row="1"
+                   Padding="10"
+                   HorizontalTextAlignment="Center">
+                <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnViewFridgeContentTapped" />
+                </Label.GestureRecognizers>
+            </Label>
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
